@@ -1,0 +1,767 @@
+:root {
+    --primaryColor: #f1f1f1;
+    --black: #222;
+    --black2: #555;
+    --black3: #252525;
+    --black4: #000;
+    --black5: #212529;
+    --orange: #eb0028;
+    --orange1: #e9304f;
+    --orange2: #f57489;
+    --orange3: #ec92a1;
+    --orange4: #f3bac3;
+    --white: #fff;
+    --grey4: rgb(241, 240, 240);
+    --grey: #959595;
+    --grey2: #666;
+    --smartBlue: #59B2E0;
+    --grey3: #ccc;
+    --secondaryColor: #2b1f4d;
+    --yellow: #ffc107;
+    --green: #19b55c;
+    --dark_green: #adeec9e5;
+    --blue: rgb(56, 10, 223);
+    --bootstrap_border: rgba(0, 0, 0, 0.125);
+    --facebook-color: #3b5998;
+    --instagram-color: #e1306c;
+    --tweeter-color: #1da1f2;
+    --whatsapp-color: #25d366;
+    --pinterest-color: #bd081c;
+    --linkedin-color:#0077b5;
+    --color-primary:#7380ec;
+    --color-danger:#ff7782;
+    --color-success:#41f1b6;
+    --color-warning:#ffbb55;
+    --color-info-dark:#7d8da1;
+    --color-info-light:#dce1eb;
+    --color-dark:#363949;
+    --color-light: rgba(132, 139, 200, 0.18);
+    --color-primary-variant:#111e88;
+    --color-dark-variant:#677483;
+    --color-background:#f6f6f9;
+
+    --card-border-radius:2rem;
+    --border-radius-1:0.4rem;
+    --border-radius-2:0.8rem;
+    --border-radius-3:1.2rem;
+
+    --card-padding:1.8rem;
+    --padding-1:1.2rem;
+
+    --box-shadow:0 2rem 3rem var(--color-light);
+    --heading-font-family: 'Poppins', sans-serif;
+    --body-font-family: 'Lato', sans-serif;
+  }
+
+  /*----------------------- DARK THEME VARIABLES ---------------------------------*/
+  .dark-theme-variables{
+    --color-background:#181a1e;
+      --white:#202528;
+    --color-dark:#edeffd;
+    --color-dark-variant:#a3bdcc;
+    --color-light: rgba(0, 0, 0, 0.4);
+    --box-shadow:0 2rem 3rem var(--color-light);
+  }
+  *{
+      margin: 0;
+      padding: 0;
+      outline: 0;
+      /* appearance: none; */
+      border: 0;
+      text-decoration: none;
+      list-style: none;
+      box-sizing: border-box;
+  }
+
+  html{
+      font-size: 14px;
+  }
+
+  .dashboard-body{
+      width: 100vw;
+      height: 100vh;
+      font-family:sans-serif;
+      background: var(--color-background);
+      user-select: none;
+      overflow-x: hidden;
+      color: var(--color-dark);
+  }
+
+  .dashboard-body .dashboard-container{
+    display: grid;
+    width: 96%;
+    margin: 0 auto;
+    gap: 1.8rem;
+    grid-template-columns: 14rem auto 23rem;
+}
+  .dashboard-body a{
+      color: var(--color-dark);
+      text-decoration: none;
+  }
+  .dashboard-body img{
+      display: block;
+      width: 100%;
+  }
+  .dashboard-body h1{
+      font-weight: 800;
+      font-size: 1.8rem;
+  }
+  .dashboard-body h2{
+      font-size: 1.4rem;
+  }
+  .dashboard-body h3{
+      font-size: 0.87rem;
+  }
+  .dashboard-body h4{
+      font-size: 0.8rem;
+  }
+  .dashboard-body h5{
+      font-size: 0.77rem;
+  }
+  .dashboard-body small{
+      font-size: 0.75rem;
+  }
+  .dashboard-body .profile-photo{
+      width: 2.8rem;
+      height: 2.8rem;
+      border-radius: 50%;
+      overflow: hidden;
+  }
+  .dashboard-body .text-muted{
+      color: var(--color-info-dark);
+  }
+  .dashboard-body p{
+      color: var(--color-dark-variant);
+  }
+
+  .dashboard-body .primary{
+      color: var(--color-primary);
+  }
+
+  .dashboard-body .danger{
+    color: var(--color-danger);
+} 
+.dashboard-body .success{
+    color: var(--color-success);
+} 
+.dashboard-body .warning{
+    color: var(--color-warning);
+}
+.dashboard-body aside{
+    height: 100vh;
+}
+
+.dashboard-body aside .dashboard-top{
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.4rem;
+}
+
+.dashboard-body aside .dashboard-logo{
+    display: flex;
+    gap: 0.8rem;
+}
+.dashboard-body aside .dashboard-logo img{
+    width: 2rem;
+    height: 2rem;
+}
+.dashboard-body aside .dashboard-top h2{
+    width: 120px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--smartBlue);
+}
+.dashboard-body aside .dashboard-top button{
+    position: relative;
+    border-radius: 50%;
+    background: var(--grey);
+    width: 2rem;
+    height: 2rem;
+    transition: all 300ms ease;
+}
+.dashboard-body aside .dashboard-top button:hover{
+    background: var(--white);
+}
+.dashboard-body aside .dashboard-top button span{
+   color: var(--white);
+   position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: x-large;
+    transition: all 300ms ease;
+}
+.dashboard-body aside .dashboard-top button span:hover{
+color: var(--grey);
+}
+.dashboard-body aside .dashboard-close{
+display: none;
+}
+
+/* =========================================SIDEBAR=============================== */
+
+.dashboard-body aside .dashboard-sidebar{
+display: flex;
+flex-direction: column;
+height: 86vh;
+position: relative;
+top: 3rem;
+}
+
+.dashboard-body aside h3{
+font-weight: 500;
+margin-bottom: 1px;
+}
+
+.dashboard-body aside .dashboard-sidebar a{
+    display: flex;
+    color: var(--color-info-dark);
+    margin-left: 2rem;
+    gap: 1rem;
+    align-items: center;
+    position: relative;
+    height: 3.7rem;
+    transition: all 300ms ease;
+}
+.dashboard-body aside .dashboard-sidebar a span{
+    font-size: 1rem;
+    transition: all 300ms ease;
+}
+.dashboard-body aside .dashboard-sidebar a:last-child{
+    position: absolute;
+    bottom: 2rem;
+    width: 100%;
+}
+
+.dashboard-body aside .dashboard-sidebar a.dashboard-active{
+background: var(--color-light);
+color: var(--color-primary);
+margin-left: 0;
+}
+.dashboard-body aside .dashboard-sidebar a.dashboard-active::before{
+content: "";
+width: 6px;
+height: 100%;
+background: var(--color-primary);
+}
+
+.dashboard-body aside .dashboard-sidebar a.dashboard-active span{
+    color: var(--color-primary);
+    margin-left: calc(1rem - 3px);
+}
+
+.dashboard-body aside .dashboard-sidebar a:hover{
+    color: var(--color-primary);
+}
+
+.dashboard-body aside .dashboard-sidebar a:hover span{
+    margin-left: 1rem;
+}
+
+.dashboard-body aside .dashboard-sidebar .dashboard-message-count{
+    background: var(--color-danger);
+    color: var(--white);
+    padding: 2px 10px;
+    font-size: 11px;
+    border-radius: var(--border-radius-1);
+}
+
+/* ======================================MAIN ======================================== */
+
+.dashboard-body main{
+    margin-top: 1.4rem;
+}
+
+.dashboard-body main .dashboard-date{
+display: inline-block;
+background: var(--color-light);
+border-radius: var(--border-radius-1);
+margin-top: 1rem;
+padding: 0.5rem 1.6rem;
+}
+
+.dashboard-body main .dashboard-date input[type="date"]{
+    background: transparent;
+    color: var(--color-dark);
+}
+
+.dashboard-body main .dashboard-insights{
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 1.6rem;    
+}
+
+.dashboard-body main .dashboard-insights > div{
+    background: var(--white);
+    padding: var(--card-padding);
+    border-radius: var(--card-border-radius);
+    margin-top: 1rem;
+    box-shadow: var(--box-shadow);
+    transition: all 300ms ease;
+}
+
+.dashboard-body main .dashboard-insights > div:hover{
+    box-shadow: none;
+}
+
+.dashboard-body main .dashboard-insights > div span{
+    background: var(--color-primary);
+    padding: 0.5rem;
+    border-radius: 50%;
+    color: var(--white);
+    font-size: 2rem;
+}
+
+.dashboard-body main .dashboard-insights > div.dashboard-expenses span{
+background: var(--color-danger);
+}
+
+.dashboard-body main .dashboard-insights > div.dashboard-income span{
+    background: var(--color-success);
+ }
+
+ .dashboard-body main .dashboard-insights > div.dashboard-middle{
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+ }
+
+ .dashboard-body main .dashboard-insights h3{
+     margin: 1rem 0 0.6rem;
+     font-size: 1rem;
+ }
+ 
+ .dashboard-body main .dashboard-insights .dashboard-left{
+    width: 40%;
+    float: left;
+}
+.dashboard-body main .dashboard-insights .dashboard-left h1{
+    font-weight: bold;
+    font-size: large;
+}
+ .dashboard-body main .dashboard-insights .dashboard-progress{
+     position: relative;
+     width: 92px;
+     height: 92px;
+     border-radius: 50%;
+     float: right;
+ }
+
+ .dashboard-body main .dashboard-insights svg{
+     width: 7rem;
+     height: 7rem;
+ }
+
+ .dashboard-body main .dashboard-insights svg circle{
+fill: none;
+stroke: var(--color-primary);
+stroke-width: 14;
+stroke-linecap: round;
+transform: translate(5px, 5px);
+stroke-dashoffset: 110;
+stroke-dasharray: 92;
+ }
+
+ .dashboard-body main .dashboard-insights .dashboard-sales svg circle{
+    stroke-dashoffset: -30;
+    stroke-dasharray: 200;
+ }
+
+ .dashboard-body main .dashboard-insights .dashboard-expenses svg circle{
+    stroke-dashoffset: 20;
+    stroke-dasharray: 80;
+ }
+
+ .dashboard-body main .dashboard-insights .dashboard-income svg circle{
+    stroke-dashoffset: 35;
+    stroke-dasharray: 110;
+ }
+
+ .dashboard-body main .dashboard-insights .dashboard-progress .number{
+position: absolute;
+top: 0;
+left: 0;
+height: 100%;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+ }
+
+ .dashboard-body main .dashboard-insights small{
+     margin-top: 1.3rem;
+     display: block;
+ }
+
+ .dashboard-body main .dashboard-recent-orders{
+     margin-top: 2rem;
+ }
+
+ .dashboard-body main .dashboard-recent-orders h2{
+margin-bottom: 0.8rem;
+color: var(--black);
+font-weight: bold;
+font-size: x-large;
+ }
+
+ .dashboard-body main .dashboard-recent-orders th{
+    color: var(--black);
+    font-weight: bold;
+    font-size: large;
+ }
+
+ .dashboard-body main .dashboard-recent-orders table{
+background: var(--white);
+width: 100%;
+border-radius: var(--card-border-radius);
+padding: var(--card-padding);
+text-align: center;
+box-shadow: var(--box-shadow);
+transition: all 300ms ease;
+ }
+
+ .dashboard-body main .dashboard-recent-orders table:hover{
+  box-shadow: none;   
+}
+
+.dashboard-body main .dashboard-recent-orders table tbody td{
+    height: 2.8rem;
+    border-bottom: 1px solid var(--color-light);
+    color: var(--color-dark-variant); 
+  }
+
+  .dashboard-body main .dashboard-recent-orders table tbody tr:last-child td{
+border: none;
+  }
+
+  .dashboard-body main .dashboard-recent-orders a{
+      text-align: center;
+      display: block;
+      margin: 1rem auto;
+      color: var(--color-primary);
+  }
+
+  .dashboard-admin-profile-photo img{
+    font-size: 1.5rem;
+    cursor: pointer;
+    border: 1px solid var(--white);
+    background: transparent;
+    border-radius: 50%;
+    width: calc(var(--size) - 17px);
+    height: calc(var(--size) - 17px);
+    margin: 1.5px;
+    transition: background 150ms ease-in-out;
+  }
+
+  .dashboard-user-profile-photo img{
+    font-size: 1.5rem;
+    cursor: pointer;
+    border: 1px solid var(--white);
+    background: transparent;
+    border-radius: 50%;
+    width: calc(var(--size) - 20px);
+    height: calc(var(--size) - 20px);
+    margin: 1.5px;
+    transition: background 150ms ease-in-out;
+  }
+  .dashboard-right{
+      margin-top: 1.4rem;
+  }
+  .dashboard-right .dashboard-top{
+      display: flex;
+      justify-content: end;
+      gap: 2rem;
+  }
+
+  .dashboard-right .dashboard-top button{
+      display: none;
+  }
+  .dashboard-right .dashboard-theme-toggler{
+      background: var(--color-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 1.6rem;
+      width: 4.2rem;
+      cursor: pointer;
+      border-radius: var(--border-radius-1);
+  }
+
+  .dashboard-right .dashboard-theme-toggler span{
+      font-size: 1.2rem;
+      width: 50%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+  .dashboard-right .dashboard-theme-toggler span.active{
+      background: var(--color-primary);
+      color: var(--white);
+      border-radius: var(--border-radius-1);
+  }
+  .dashboard-right .dashboard-top .dashboard-profile{
+      display: flex;
+      gap: 2rem;
+      text-align: right;
+  }
+
+  /* -----------------------RECENT UPDATES ---------------- */
+  .dashboard-right .dashboard-recent-updates{
+      margin-top: 1rem;
+  }
+
+  .dashboard-right .dashboard-recent-updates h2{
+      margin-bottom: 0.8rem;
+  }
+
+  .dashboard-right .dashboard-recent-updates .dashboard-updates{
+      background: var(--white);
+      padding: var(--card-padding);
+      border-radius: var(--card-border-radius);
+      box-shadow: var(--box-shadow);
+      transition: all 300ms ease;
+  }
+  
+  .dashboard-right .dashboard-recent-updates .dashboard-updates:hover{
+      box-shadow: none;
+  }
+
+  .dashboard-right .dashboard-recent-updates .dashboard-updates .dashboard-update{
+      display: grid;
+      grid-template-columns: 2.6rem auto;
+      gap: 1rem;
+      margin-bottom: 1rem;
+  }
+
+  /* =======================SALES ANALYTICS =================================*/
+  
+  .dashboard-right .dashboard-sales-analytics{
+      margin-top: 2rem;
+  }
+
+  .dashboard-right .dashboard-sales-analytics h2{
+    margin-bottom: 0.8rem;
+}
+
+.dashboard-right .dashboard-sales-analytics .dashboard-item{
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.7rem;
+    padding: 1.4rem var(--card-padding);
+    border-radius: var(--border-radius-3);
+    box-shadow: var(--box-shadow);
+    transition: all 300ms ease;
+}
+
+.dashboard-right .dashboard-sales-analytics .dashboard-item:hover{
+box-shadow: none;
+}
+
+.dashboard-right .dashboard-sales-analytics .dashboard-item .dashboard-right{
+ display: flex;
+ justify-content: space-between;
+ align-items: flex-start;
+ margin: 0;
+ width: 100%;   
+}
+.dashboard-right .dashboard-sales-analytics .dashboard-item .dashboard-icon{
+    padding: 0.6rem;
+    color: var(--white);
+    border-radius: 50%;
+    background: var(--color-primary);
+    display: flex;
+}
+
+.dashboard-right .dashboard-sales-analytics .dashboard-item.offline .dashboard-icon{
+background: var(--color-danger);
+}
+
+.dashboard-right .dashboard-sales-analytics .dashboard-item.customers .dashboard-icon{
+    background: var(--color-success);
+    }
+
+    .dashboard-right .dashboard-sales-analytics .add-product{
+        background: transparent;
+        border: 2px dashed var(--color-primary);
+        color: var(--color-primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .dashboard-right .dashboard-sales-analytics .add-product:hover{
+        background: var(--color-primary);
+        color: white;
+    }
+    .dashboard-right .dashboard-sales-analytics .add-product div{
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+    }
+
+    .dashboard-right .dashboard-sales-analytics .add-product div h3{
+        font-weight: 600;
+    }
+
+    /* ==================================== MEDIA QUERIES ==================================== */
+    @media screen and (max-width:1200px){
+        
+        .dashboard-body .dashboard-container{
+            width: 94%;
+            grid-template-columns: 7rem auto 23rem;
+        }
+
+        .dashboard-body aside .dashboard-top h2, .dashboard-body aside .dashboard-top button{
+            display: none;
+        }
+        .dashboard-body aside .dashboard-sidebar h3{
+            display: none;
+        }
+        .dashboard-body aside .dashboard-sidebar a{
+            width: 5.6rem;
+        }
+        .dashboard-body aside .dashboard-sidebar a:last-child{
+            position: relative;
+            margin-top: 1.8rem;
+        }
+
+        .dashboard-body main .dashboard-insights{
+            grid-template-columns: 1fr;
+            gap: 0;
+        }
+        .dashboard-body main .dashboard-recent-orders{
+            width: 94%;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            margin: 7rem 0 0 8.8rem;
+        }
+
+        .dashboard-body main .dashboard-recent-orders table{
+            width: 83vw;
+        }
+
+        .dashboard-body main .dashboard-recent-orders table thead tr th:last-child, 
+        .dashboard-body main .dashboard-recent-orders table thead tr th:first-child{
+            display: none;
+        }
+        
+        .dashboard-body main .dashboard-recent-orders table tbody tr td:last-child, 
+        .dashboard-body main .dashboard-recent-orders table tbody tr td:first-child{
+            display: none;
+        }
+    }
+    @media screen and (max-width:768px){
+        .dashboard-body .dashboard-container{
+            width: 100%;
+            grid-template-columns: 1fr;
+        }
+
+        .dashboard-body aside {
+            position: fixed;
+            left: -100%;
+            background: var(--white);
+            width: 18rem;
+            z-index: 3;
+            box-shadow: 1rem 3rem 4rem var(--color-light);
+            height: 100vh;
+            padding-right: var(--card-padding);
+            display: none;
+            animation: showMenu 400ms ease forwards;
+        }
+
+        @keyframes showMenu {
+            to{
+                left: 0;
+            }
+        }
+        .dashboard-body aside .dashboard-logo{
+            margin-left: 1rem;
+        }
+        .dashboard-body aside .dashboard-logo h2{
+            display: inline;
+        }
+        .dashboard-body aside .dashboard-sidebar h3{
+            display: inline;
+        }
+         .dashboard-body aside .dashboard-top button{
+             display: inline;
+         }
+
+         .dashboard-body aside .dashboard-sidebar a{
+            width: 100%;
+            height: 3.4rem;
+        }
+        .dashboard-body aside .dashboard-sidebar a:last-child{
+           position: absolute;
+           bottom: 5rem;
+        }
+        .dashboard-body aside .dashboard-close{
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .dashboard-body main{
+            margin-top: 8rem;
+            padding: 0 1rem;
+        }
+        .dashboard-body main .dashboard-recent-orders{
+            position: relative;
+            margin: 3rem 0 0 0;
+            width: 100%;
+        }
+        .dashboard-body main .dashboard-recent-orders table{
+            width: 100%;
+            margin: 0;
+        }
+
+        .dashboard-right{
+            width: 94%;
+            margin: 0 auto 4rem;
+        }
+        .dashboard-right .dashboard-top{
+           position: fixed;
+           top: 0;
+           left: 0;
+           align-items: center;
+           padding: 0 0.8rem;
+           height: 4.6rem;
+           background: var(--white);
+           width: 100%;
+           margin: 0;
+           z-index: 2;
+           box-shadow: 0 1rem 1rem var(--color-light);
+        }
+
+        .dashboard-right .dashboard-top .dashboard-theme-toggler{
+            width: 4.4rem;
+            position: absolute;
+            left: 66%;
+        }
+
+        .dashboard-right .dashboard-profile .dashbord-info{
+            display: none;
+        }
+        .dashboard-right .dashboard-top button{
+            display: inline-block;
+            background: transparent;
+            cursor: pointer;
+            color: var(--color-dark);
+            position: absolute;
+            left: 1rem;
+        }
+
+        .dashboard-right .dashboard-top button span{
+            font-size: 2rem;
+        }
+    }

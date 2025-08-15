@@ -1,0 +1,58 @@
+
+.has-search .form-control {
+    padding-left: 2.375rem;
+    font-size: large;
+}
+ 
+.has-search .form-control-feedback {
+    position: absolute;
+    z-index: 2;
+    display: block;
+    width: 2.375rem;
+    height: 2.375rem;
+    margin-top: 7px;
+    margin-left: 2px;
+    line-height: 2.375rem;
+    text-align: center;
+    pointer-events: none;
+    color: #aaa;
+}
+
+.has-password-search .form-control {
+    padding-left: 2.375rem;
+
+}
+ 
+.has-password-search .form-control-feedback {
+    position: absolute;
+    z-index: 2;
+    display: block;
+    width: 2.375rem;
+    height: 2.375rem;
+    line-height: 2.375rem;
+    text-align: center;
+    color: #aaa;
+}
+
+.admin-has-search .form-control {
+    padding-left: 2.375rem;
+}
+ 
+.admin-has-search .form-control-feedback {
+    position: absolute;
+    z-index: 2;
+    display: block;
+    width: 2.375rem;
+    height: 2.375rem;
+    line-height: 2.375rem;
+    text-align: center;
+    pointer-events: none;
+    color: #aaa;
+}
+
+@media (max-width: 767px){
+.has-search{
+    float: left;
+    display: none;
+}
+}
